@@ -1,0 +1,800 @@
+body {
+  overflow-x: hidden;
+}
+
+.frame {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  position: relative;
+  width: 100vw;
+  max-width: 100vw;
+  box-sizing: border-box;
+}
+
+.frame .hero-section {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  height: 909px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+}
+
+.frame .div {
+  overflow: hidden;
+  background: linear-gradient(
+    261deg,
+    rgba(255, 231, 235, 1) 0%,
+    rgba(255, 191, 202, 1) 100%
+  );
+  height: 909px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+}
+
+.frame .group {
+  position: absolute;
+  top: 190px;
+  left: 766px;
+  width: 634px;
+  height: 727px;
+}
+
+.frame .group-2 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 634px;
+  height: 727px;
+}
+
+.frame .ellipse {
+  top: 93px;
+  left: 1px;
+  width: 634px;
+  height: 634px;
+  border-radius: 316.94px;
+  background: radial-gradient(
+    50% 50% at 55% 50%,
+    rgba(255, 228, 233, 1) 0%,
+    rgba(255, 203, 212, 1) 100%
+  );
+  position: absolute;
+  aspect-ratio: 1;
+}
+
+.frame .ellipse-2 {
+  top: 172px;
+  left: 79px;
+  width: 476px;
+  height: 476px;
+  border-radius: 238.22px;
+  background: radial-gradient(
+    50% 50% at 50% 50%,
+    rgba(254, 205, 213, 1) 0%,
+    rgba(255, 226, 231, 1) 100%
+  );
+  position: absolute;
+  aspect-ratio: 1;
+}
+
+.frame .portrait-happy-young {
+  position: absolute;
+  top: 0;
+  left: 45px;
+  width: 506px;
+  height: 719px;
+  aspect-ratio: 0.7;
+}
+
+.frame .div-2 {
+  display: flex;
+  width: 271px;
+  height: 133px;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 30px;
+  position: absolute;
+  top: 544px;
+  left: 363px;
+  background-color: #ffffff;
+  border-radius: 10px;
+}
+
+.frame .mask-group {
+  position: relative;
+  width: 80px;
+  height: 80px;
+  margin-top: -3.29px;
+  margin-bottom: -3.29px;
+  margin-left: -6.67px;
+}
+
+.frame .div-3 {
+  display: flex;
+  flex-direction: column;
+  width: 124px;
+  align-items: flex-start;
+  position: relative;
+  margin-top: -1.29px;
+  margin-bottom: -1.29px;
+  margin-right: -6.67px;
+}
+
+.frame .text-wrapper {
+  align-self: stretch;
+  font-family: "Figtree-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #000000;
+  font-size: 30px;
+  position: relative;
+  margin-top: -1.00px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .online-resume {
+  position: relative;
+  align-self: stretch;
+  font-family: "Figtree-Medium", Helvetica;
+  font-weight: 500;
+  color: #666666;
+  font-size: 17px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .div-4 {
+  display: flex;
+  flex-direction: column;
+  width: 620px;
+  align-items: flex-start;
+  gap: 38px;
+  position: absolute;
+  top: 228px;
+  left: 100px;
+}
+
+.frame .your-resume-deserves {
+  position: relative;
+  align-self: stretch;
+  margin-top: -1.00px;
+  font-family: "Figtree-Bold", Helvetica;
+  font-weight: 700;
+  color: var(--colorpalletneutralneutral-500);
+  font-size: 64px;
+  letter-spacing: 0;
+  line-height: 64px;
+}
+
+.frame .span {
+  color: #000000;
+  line-height: 78px;
+}
+
+.frame .text-wrapper-2 {
+  color: #fa1239;
+  line-height: 85px;
+}
+
+.frame .text-wrapper-3 {
+  color: #000000;
+  line-height: 85px;
+}
+
+.frame .if-your-resume-isn-t {
+  position: relative;
+  width: 485px;
+  font-family: "Figtree-Regular", Helvetica;
+  font-weight: 400;
+  color: var(--colorpalletneutralneutral-500);
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 34px;
+}
+
+.frame .div-5 {
+  display: inline-flex;
+  align-items: center;
+  gap: 24px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.frame .buttons {
+  display: inline-flex;
+  height: 46px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 22px;
+  position: relative;
+  flex: 0 0 auto;
+  background-color: #ffffff;
+  border-radius: 30px;
+  border: 1px solid;
+  border-color: var(--colorpalletprimaryprimary-500);
+  box-shadow: var(--button-shadow);
+}
+
+.frame .contact {
+  position: relative;
+  width: fit-content;
+  margin-top: -3.00px;
+  margin-bottom: -1.00px;
+  font-family: "Figtree-Medium", Helvetica;
+  font-weight: 500;
+  color: var(--colorpalletprimaryprimary-500);
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .contact-wrapper {
+  all: unset;
+  box-sizing: border-box;
+  display: inline-flex;
+  height: 46px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 22px;
+  position: relative;
+  flex: 0 0 auto;
+  background-color: var(--colorpalletprimaryprimary-500);
+  border-radius: 30px;
+  box-shadow: var(--button-shadow);
+}
+
+.frame .contact-2 {
+  position: relative;
+  width: fit-content;
+  margin-top: -3.00px;
+  margin-bottom: -1.00px;
+  font-family: "Figtree-Medium", Helvetica;
+  font-weight: 500;
+  color: #ffffff;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .group-3 {
+  position: absolute;
+  top: 153px;
+  left: 0;
+  width: 363px;
+  height: 17px;
+}
+
+.frame .vector {
+  position: absolute;
+  top: -1px;
+  left: 48px;
+  width: 269px;
+  height: 9px;
+}
+
+.frame .img {
+  position: absolute;
+  top: 7px;
+  left: 0;
+  width: 363px;
+  height: 12px;
+}
+
+.frame .div-6 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px 15px;
+  position: absolute;
+  top: 585px;
+  left: 729px;
+  background-color: #ffffffc9;
+  border-radius: 10px;
+  backdrop-filter: blur(45.5px) brightness(100%);
+  -webkit-backdrop-filter: blur(45.5px) brightness(100%);
+}
+
+.frame .text-wrapper-4 {
+  width: fit-content;
+  font-family: "Inter-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #1cb098;
+  font-size: 64px;
+  position: relative;
+  margin-top: -1.00px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .div-7 {
+  display: flex;
+  flex-direction: column;
+  width: 199px;
+  align-items: flex-start;
+  gap: 11px;
+  position: relative;
+}
+
+.frame .div-8 {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.frame .vector-2 {
+  position: relative;
+  width: 17.12px;
+  height: 16.35px;
+}
+
+.frame .text-wrapper-5 {
+  position: relative;
+  align-self: stretch;
+  font-family: "Figtree-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .frame-wrapper {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  align-items: flex-start;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: #ffffff;
+}
+
+.frame .div-9 {
+  display: flex;
+  height: 100px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0px 100px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+}
+
+.frame .group-4 {
+  position: relative;
+  width: 231.17px;
+  height: 58px;
+  aspect-ratio: 3.99;
+}
+
+.frame .div-10 {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 10px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.frame .div-wrapper {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.frame .text-wrapper-6 {
+  position: relative;
+  width: fit-content;
+  margin-top: -1.00px;
+  font-family: var(--typography-18-medium-font-family);
+  font-weight: var(--typography-18-medium-font-weight);
+  color: #282828;
+  font-size: var(--typography-18-medium-font-size);
+  letter-spacing: var(--typography-18-medium-letter-spacing);
+  line-height: var(--typography-18-medium-line-height);
+  font-style: var(--typography-18-medium-font-style);
+}
+
+.frame .buttons-2 {
+  display: inline-flex;
+  height: 46px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 22px;
+  position: relative;
+  flex: 0 0 auto;
+  background-color: var(--colorpalletprimaryprimary-500);
+  border-radius: 30px;
+  box-shadow: var(--button-shadow);
+}
+
+.frame .div-11 {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 708px;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+.frame .group-5 {
+  position: absolute;
+  top: -74px;
+  left: -1px;
+  width: 1442px;
+  height: 862px;
+  background-color: #ffffffcc;
+}
+
+.frame .div-12 {
+  display: flex;
+  flex-direction: column;
+  width: 1255px;
+  align-items: flex-start;
+  gap: 50px;
+  position: absolute;
+  top: 50px;
+  left: 100px;
+}
+
+.frame .div-13 {
+  display: flex;
+  flex-direction: column;
+  width: 1240px;
+  align-items: center;
+  justify-content: center;
+  gap: 26px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.frame .div-wrapper-2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.frame .what-you-get-wrapper {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px 20px;
+  position: relative;
+  flex: 0 0 auto;
+  background-color: #fd92a44c;
+  border-radius: 6px;
+}
+
+.frame .what-you-get {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  margin-top: -1.00px;
+  font-family: "Figtree-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #000000;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .you-re-not-just {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  margin-top: -1.00px;
+  font-family: var(--typography-h4-26-semibold-font-family);
+  font-weight: var(--typography-h4-26-semibold-font-weight);
+  color: #000000;
+  font-size: var(--typography-h4-26-semibold-font-size);
+  text-align: center;
+  letter-spacing: var(--typography-h4-26-semibold-letter-spacing);
+  line-height: var(--typography-h4-26-semibold-line-height);
+  font-style: var(--typography-h4-26-semibold-font-style);
+}
+
+.frame .div-14 {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.frame .div-15 {
+  display: flex;
+  flex-direction: column;
+  height: 450px;
+  align-items: flex-start;
+  gap: 24px;
+  padding: 20px;
+  position: relative;
+  flex: 1;
+  flex-grow: 1;
+  background-color: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0px 4px 16px #00000014;
+}
+
+.frame .div-16 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.frame .CMS {
+  position: relative;
+  width: 300px;
+  height: 200px;
+  margin-left: -20.62px;
+  margin-right: -20.62px;
+  aspect-ratio: 1.5;
+}
+
+.frame .p {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  font-family: var(--typography-20-medium-font-family);
+  font-weight: var(--typography-20-medium-font-weight);
+  color: var(--colorpalletneutralneutral-500);
+  font-size: var(--typography-20-medium-font-size);
+  letter-spacing: var(--typography-20-medium-letter-spacing);
+  line-height: var(--typography-20-medium-line-height);
+  font-style: var(--typography-20-medium-font-style);
+}
+
+.frame .text-wrapper-7 {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  font-family: "Figtree-Regular", Helvetica;
+  font-weight: 400;
+  color: var(--colorpalletneutralneutral-500);
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 30px;
+}
+
+.frame .div-wrapper-3 {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 10px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.frame .text-wrapper-8 {
+  flex: 1;
+  height: 48px;
+  margin-top: -1.00px;
+  font-family: var(--typography-20-medium-font-family);
+  font-weight: var(--typography-20-medium-font-weight);
+  font-size: var(--typography-20-medium-font-size);
+  line-height: var(--typography-20-medium-line-height);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--colorpalletneutralneutral-500);
+  letter-spacing: var(--typography-20-medium-letter-spacing);
+  font-style: var(--typography-20-medium-font-style);
+}
+
+/* MOBILE RESPONSIVE STYLES ONLY */
+@media (max-width: 768px) {
+  .frame {
+    width: 100vw;
+  }
+
+  /* Hide desktop navigation */
+  .frame .div-9 > .div-5:not(:first-child):not(:last-child) {
+    display: none;
+  }
+
+  .frame .div-9 {
+    padding: 0px 20px;
+    height: 80px;
+  }
+
+  .frame .group-4 {
+    width: 150px;
+    height: auto;
+  }
+
+  /* Hero Section - Make it stack */
+  .frame .hero-section {
+    height: auto;
+    min-height: 100vh;
+  }
+
+  .frame .div {
+    height: auto;
+    min-height: 100vh;
+    padding: 100px 20px 40px;
+  }
+
+  /* Stack elements vertically */
+  .frame .div-4 {
+    position: relative;
+    top: 0;
+    left: 0;
+    width: 100%;
+    max-width: 100%;
+    gap: 24px;
+    order: 2;
+  }
+
+  .frame .your-resume-deserves {
+    font-size: 40px;
+    line-height: 48px;
+  }
+
+  .frame .if-your-resume-isn-t {
+    width: 100%;
+    font-size: 14px;
+    line-height: 28px;
+  }
+
+  .frame .div-5 {
+    flex-wrap: wrap;
+    gap: 12px;
+    width: 100%;
+  }
+
+  .frame .buttons,
+  .frame .contact-wrapper {
+    flex: 1;
+    min-width: 140px;
+  }
+
+  .frame .group {
+    position: relative;
+    top: 0;
+    left: 0;
+    width: 90%;
+    max-width: 400px;
+    height: auto;
+    margin: 0 auto 30px;
+    order: 1;
+  }
+
+  .frame .group-2 {
+    position: relative;
+    width: 100%;
+    height: auto;
+    padding-bottom: 115%;
+  }
+
+  .frame .ellipse,
+  .frame .ellipse-2 {
+    width: 100%;
+    height: 100%;
+  }
+
+  .frame .portrait-happy-young {
+    width: 85%;
+    height: 100%;
+    left: 7.5%;
+  }
+
+  .frame .div-2 {
+    position: relative;
+    top: 0;
+    left: 0;
+    width: auto;
+    max-width: 280px;
+    height: auto;
+    margin: 20px auto;
+    order: 3;
+  }
+
+  .frame .div-6 {
+    position: relative;
+    top: 0;
+    left: 0;
+    margin: 20px auto;
+    order: 4;
+  }
+
+  .frame .group-3 {
+    display: none;
+  }
+
+  /* What You Get Section */
+  .frame .div-11 {
+    height: auto;
+    padding: 50px 20px;
+  }
+
+  .frame .div-12 {
+    width: 100%;
+    left: 0;
+    padding: 0;
+    position: relative;
+    gap: 40px;
+  }
+
+  .frame .div-13 {
+    width: 100%;
+  }
+
+  .frame .div-14 {
+    flex-direction: column;
+  }
+
+  .frame .div-15 {
+    width: 100%;
+    height: auto;
+    min-height: 350px;
+  }
+
+  .frame .CMS {
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+    margin-left: 0;
+    margin-right: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .frame .your-resume-deserves {
+    font-size: 32px;
+    line-height: 40px;
+  }
+
+  .frame .text-wrapper-4 {
+    font-size: 48px;
+  }
+
+  .frame .text-wrapper-5 {
+    font-size: 18px;
+  }
+
+  .frame .text-wrapper {
+    font-size: 24px;
+  }
+
+  .frame .online-resume {
+    font-size: 14px;
+  }
+}

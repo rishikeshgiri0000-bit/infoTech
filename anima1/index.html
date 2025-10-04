@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="globals.css" />
+    <link rel="stylesheet" href="styleguide.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Mobile Sidebar Trigger & Sidebar -->
+    <div id="mobileSidebarTrigger" style="display:none; position:fixed; top:20px; left:20px; z-index:1000; background:#fa1239; color:#fff; border-radius:50%; width:40px; height:40px; align-items:center; justify-content:center; font-size:28px; cursor:pointer; box-shadow:0 2px 8px rgba(0,0,0,0.1);">
+      &#9776;
+    </div>
+  <div id="mobileSidebar" style="display:none; position:fixed; top:0; left:0; width:70vw; max-width:320px; height:100vh; background:#fff; box-shadow:2px 0 12px rgba(0,0,0,0.15); z-index:9999; padding:32px 20px 20px 20px; overflow-y:auto;">
+      <div style="display:flex; justify-content:flex-end;">
+        <span id="closeSidebar" style="font-size:28px; cursor:pointer;">&times;</span>
+      </div>
+      <nav style="margin-top:32px; display:flex; flex-direction:column; gap:24px;">
+        <a href="#" style="color:#fa1239; font-weight:bold; text-decoration:none; font-size:20px;">Home</a>
+        <a href="#" style="color:#fa1239; font-weight:bold; text-decoration:none; font-size:20px;">About Us</a>
+        <a href="#" style="color:#fa1239; font-weight:bold; text-decoration:none; font-size:20px;">Our Services</a>
+        <a href="#" style="color:#fa1239; font-weight:bold; text-decoration:none; font-size:20px;">Pricing</a>
+        <a href="#" style="color:#fa1239; font-weight:bold; text-decoration:none; font-size:20px;">Faq</a>
+        <a href="#" style="margin-top:32px; background:#fa1239; color:#fff; border-radius:24px; padding:12px 0; text-align:center; font-weight:bold; text-decoration:none; font-size:18px;">Get A Quote</a>
+      </nav>
+    </div>
+    <script>
+      function checkMobile() {
+        return window.innerWidth <= 768;
+      }
+      function toggleSidebar(show) {
+        document.getElementById('mobileSidebar').style.display = show ? 'block' : 'none';
+      }
+      function showTrigger(show) {
+        document.getElementById('mobileSidebarTrigger').style.display = show ? 'flex' : 'none';
+      }
+      window.addEventListener('resize', function() {
+        showTrigger(checkMobile());
+        if (!checkMobile()) toggleSidebar(false);
+      });
+      document.addEventListener('DOMContentLoaded', function() {
+        showTrigger(checkMobile());
+        document.getElementById('mobileSidebarTrigger').onclick = function() { toggleSidebar(true); };
+        document.getElementById('closeSidebar').onclick = function() { toggleSidebar(false); };
+      });
+    </script>
+    <!-- End Mobile Sidebar -->
+    <div class="frame">
+      <div class="hero-section">
+        <div class="div">
+          <div class="group">
+            <div class="group-2">
+              <div class="ellipse"></div>
+              <div class="ellipse-2"></div>
+              <img
+                class="portrait-happy-young"
+                src="image_2025-10-02_231727595 (1).png"
+              />
+            </div>
+            <div class="div-2">
+              <img class="mask-group" src="b.png" />
+              <div class="div-3">
+                <div class="text-wrapper">260+</div>
+                <div class="online-resume">Online Resume Created</div>
+              </div>
+            </div>
+          </div>
+          <div class="div-4">
+            <p class="your-resume-deserves">
+              <span class="span">Your Resume </span>
+              <span class="text-wrapper-2">Deserves A Yes</span>
+              <span class="text-wrapper-3"> Let’s Make It Happen</span>
+            </p>
+            <p class="if-your-resume-isn-t">
+              If Your Resume Isn’t Getting Responses, It’s Time For An Upgrade. Get An Ats-optimized Resume Crafted By
+              Hr Experts To Help You Land More Interviews. Our Resumes Are Designed To Get Your Foot In The Door And
+              Place Your Name At The Top Of The Shortlist.
+            </p>
+            <div class="div-5">
+              <div class="buttons"><div class="contact">RESUME PAKAGES</div></div>
+              <button class="contact-wrapper"><div class="contact-2">CONTACT US</div></button>
+            </div>
+            <div class="group-3">
+              <img class="vector" src="img/vector-1.svg" /> <img class="img" src="img/vector-2.svg" />
+            </div>
+          </div>
+          <div class="div-6">
+            <div class="text-wrapper-4">4.9</div>
+            <div class="div-7">
+              <div class="div-8">
+                <img class="vector-2" src="a.png" />
+                <img class="vector-2" src="a.png" />
+                <img class="vector-2" src="a.png" />
+                <img class="vector-2" src="a.png" />
+                <img class="vector-2" src="a.png" />
+              </div>
+              <div class="text-wrapper-5">Instructor Rating</div>
+            </div>
+          </div>
+        </div>
+        <div class="frame-wrapper">
+          <div class="div-9">
+            <img class="group-4" src="image_2025-10-02_232642028.png" />
+            <div class="div-5">
+              <div class="div-10">
+                <div class="div-wrapper"><div class="text-wrapper-6">Home</div></div>
+              </div>
+              <div class="div-10">
+                <div class="div-wrapper"><div class="text-wrapper-6">About Us</div></div>
+              </div>
+              <div class="div-10">
+                <div class="div-wrapper"><div class="text-wrapper-6">Our Services</div></div>
+              </div>
+              <div class="div-10">
+                <div class="div-wrapper"><div class="text-wrapper-6">Pricing</div></div>
+              </div>
+              <div class="div-10">
+                <div class="div-wrapper"><div class="text-wrapper-6">Faq</div></div>
+              </div>
+            </div>
+            <div class="div-5">
+              <div class="buttons-2"><div class="contact-2">Get A Quote</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="div-11">
+        <div class="group-5"></div>
+        <div class="div-12">
+          <div class="div-13">
+            <div class="div-wrapper-2">
+              <div class="what-you-get-wrapper"><div class="what-you-get">What You Get</div></div>
+            </div>
+            <div class="div-wrapper-2">
+              <p class="you-re-not-just">You’re Not Just Another Applicant And your Resume shouldn’t Look Like One</p>
+            </div>
+          </div>
+          <div class="div-14">
+            <div class="div-15">
+              <div class="div-16">
+                <img class="CMS" src="image_2025-10-02_235929973 (1).png" />
+                <p class="p">A Resume That Passes ATS Filters</p>
+              </div>
+              <p class="text-wrapper-7">
+                Get a professionally written, keyword-optimized resume that lands in recruiter inboxes—not rejection
+                piles.
+              </p>
+            </div>
+            <div class="div-15">
+              <div class="div-16">
+                <img class="CMS" src="image_2025-10-02_235950020 (1).png" />
+                <p class="p">A Cover Letter That Gets Read</p>
+              </div>
+              <p class="text-wrapper-7">
+                Stand out with a cover letter that speaks directly to the role and reflects your strengths.
+              </p>
+            </div>
+            <div class="div-15">
+              <div class="div-16">
+                <img class="CMS" src="image_2025-10-03_000034200 (1).png" />
+                <p class="p">A LinkedIn Profile That Works For You</p>
+              </div>
+              <p class="text-wrapper-7">
+                Attract the right eyes, start conversations, and show up in recruiter searches.
+              </p>
+            </div>
+            <div class="div-15">
+              <div class="div-16">
+                <img class="CMS" src="image_2025-10-03_000056595 (1).png" />
+                <div class="div-wrapper-3"><div class="text-wrapper-8">Interview Confidence</div></div>
+              </div>
+              <p class="text-wrapper-7">
+                Interview preperation with real HR professionals so you speak clearly,confidently, and convincingly.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
